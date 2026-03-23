@@ -32,6 +32,7 @@
 !/anygen/
 !/zoom/
 !/drawio/
+!/katana-replacement/
 
 # Step 5: Inside each software dir, ignore everything (including dotfiles)
 /gimp/*
@@ -56,6 +57,8 @@
 /zoom/.*
 /drawio/*
 /drawio/.*
+/katana-replacement/*
+/katana-replacement/.*
 
 # Step 6: ...except agent-harness/
 !/gimp/agent-harness/
@@ -69,6 +72,7 @@
 !/anygen/agent-harness/
 !/zoom/agent-harness/
 !/drawio/agent-harness/
+!/katana-replacement/agent-harness/
 
 # Step 7: Ignore build artifacts within allowed dirs
 **/__pycache__/
@@ -91,6 +95,7 @@
 
 assets/gen_typing_gif.py
 !README_CN.md
+!PLAN.md
 !opencode-commands/
 !/qoder-plugin/
 
